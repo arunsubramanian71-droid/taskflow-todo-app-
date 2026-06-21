@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium To-Do App</title>
+  <!-- Google Fonts for Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient background glow elements -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <main class="app-container">
+    <header class="app-header">
+      <h1 class="app-title">TaskFlow</h1>
+      <p class="app-subtitle">Stay organized and focused on your goals</p>
+    </header>
+
+    <!-- Task Creation Form -->
+    <section class="task-form-section">
+      <form id="todo-form" class="todo-form">
+        <div class="input-group">
+          <label for="todo-input" class="sr-only">Add a new task</label>
+          <input 
+            type="text" 
+            id="todo-input" 
+            placeholder="What needs to be done?" 
+            autocomplete="off" 
+            required
+          >
+          <button type="submit" id="add-task-btn" aria-label="Add Task">
+            <span class="btn-icon">+</span>
+            <span class="btn-text">Add</span>
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Tasks List Section -->
+    <section class="task-list-section">
+      <ul id="todo-list" class="todo-list">
+        <!-- Tasks will be rendered dynamically by JavaScript -->
+      </ul>
+    </section>
+
+    <!-- Footer Stats Section -->
+    <footer class="app-footer">
+      <div class="todo-stats">
+        <span id="remaining-count" class="remaining-count">0 tasks left</span>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Application Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
